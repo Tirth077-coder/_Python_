@@ -1,0 +1,18 @@
+#INDEXING 
+#STRING ALWAYS STARTS WITH A 0
+#print(str[START:END:JUMP])
+
+str1 = "TIRTH_IS_NAME"
+
+print(str1[4])
+
+#SLICING IN STRINGS (POSITIVE INDEX)
+
+print(str1[0:3])
+print(str1[1:len(str1)])
+print(str1[2:])
+
+#SLICING IN STRINGS (NEGATIVE INDEX) ONLY WORKS IN PYTHON
+#STARTS WITH LAST DIGIT -1
+str2 = "apples"
+print(str2[-3:-1])
